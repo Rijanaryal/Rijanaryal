@@ -1,371 +1,254 @@
 
-<!-- ====================================================== -->
-<!--              REEJAN ARYAL / DEVELOPER PROFILE          -->
-<!-- ====================================================== -->
+<!-- REEJAN ARYAL // PERSONAL DEVELOPMENT LAB -->
 
 <div align="center">
 
 <a href="https://rijanaryal.com.np">
-  <img src="./assets/reejan-arcade.gif" width="100%" alt="Reejan Aryal — Developer Interface"/>
+  <img src="./assets/reejan-arcade.gif" width="100%" alt="REEJAN / DEV LAB"/>
 </a>
 
-<br/>
+<h1>R E E J A N .</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=850&lines=Initializing+developer+environment...;Software+Developer+%2F+Creative+Engineer;Building+at+the+intersection+of+code+and+design.;Always+learning.+Always+building.;%3E+System+operational." alt="Developer Terminal"/>
+<code>SOFTWARE DEVELOPMENT / CREATIVE COMPUTING / SECURITY</code>
 
-<br/>
+<br/><br/>
 
-<a href="https://rijanaryal.com.np">
-  <img src="https://img.shields.io/badge/PORTFOLIO-050505?style=for-the-badge&logo=vercel&logoColor=00E5FF"/>
-</a>
-<a href="https://github.com/Rijanaryal">
-  <img src="https://img.shields.io/badge/GITHUB-050505?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="mailto:rijanaryal1868@gmail.com">
-  <img src="https://img.shields.io/badge/CONTACT-050505?style=for-the-badge&logo=gmail&logoColor=A78BFA"/>
-</a>
+<a href="https://rijanaryal.com.np">Portfolio ↗</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/Rijanaryal?tab=repositories">Repositories ↗</a>
+&nbsp; · &nbsp;
+<a href="mailto:rijanaryal1868@gmail.com">Contact ↗</a>
 
-<br/>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Rijanaryal&style=flat-square&color=111827&label=PROFILE+REQUESTS"/>
-
-<br/>
-
-<sub>KATHMANDU, NEPAL &nbsp; / &nbsp; SOFTWARE DEVELOPMENT &nbsp; / &nbsp; EST. IN CURIOSITY</sub>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1000&color=8B949E&center=true&vCenter=true&width=650&lines=Exploring+the+space+between+design+and+engineering.;Building+software.+Breaking+assumptions.;Kathmandu%2C+Nepal+%2F+UTC%2B05%3A45" alt="Developer introduction"/>
 
 </div>
 
 ---
 
-### `01 / IDENTITY`
+### /01 — Identity
+
+```yaml
+developer:
+  name: Reejan Aryal
+  origin: Kathmandu, Nepal
+  education: BSc CSIT @ ASCOL
+  discipline: Software Development
+
+  interests:
+    - Full-stack engineering
+    - Creative interfaces
+    - Artificial intelligence
+    - Cybersecurity
+    - Open-source software
+
+  environment:
+    editor: VS Code
+    version_control: Git
+    mindset: Experiment, understand, iterate.
+```
+
+I'm a computer science student and software developer interested in how digital products are designed, engineered, and secured.
+
+My work revolves around building applications, exploring new technologies, and understanding the systems behind the interface.
+
+---
+
+### /02 — Development environment
 
 <table>
 <tr>
-<td width="60%" valign="top">
-
-```bash
-reejan@dev:~$ whoami
-
-NAME       Reejan Aryal
-LOCATION   Kathmandu, Nepal
-ROLE       Software Developer
-EDUCATION  BSc CSIT · ASCOL
-FOCUS      Software / Design / AI
-STATUS     Building & Learning
-```
-
-I build digital experiences with a focus on clean interfaces, thoughtful engineering, and practical functionality.
-
-Currently exploring full-stack development, backend architecture, artificial intelligence, and cybersecurity fundamentals.
-
-I believe the best way to understand technology is to build with it.
-
+<td width="25%"><b>Core languages</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,php&theme=dark"/>
 </td>
-<td width="40%" align="center" valign="middle">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Rijanaryal&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=A78BFA&text_color=C9D1D9&border_radius=12" width="100%" alt="GitHub Statistics"/>
-
+</tr>
+<tr>
+<td><b>Interface</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark"/>
+</td>
+</tr>
+<tr>
+<td><b>Server</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark"/>
+</td>
+</tr>
+<tr>
+<td><b>Data</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase&theme=dark"/>
+</td>
+</tr>
+<tr>
+<td><b>Workspace</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark"/>
+</td>
+</tr>
+<tr>
+<td><b>Deployment</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=vercel,netlify&theme=dark"/>
 </td>
 </tr>
 </table>
 
-> Curiosity drives the experiment. Engineering makes it real.
+<sub>Tools I work with, learn, and experiment with.</sub>
 
 ---
 
-### `02 / DEVELOPER RUNTIME`
+### /03 — Project archive
 
-```javascript
-const developer = {
-  name: "Reejan Aryal",
-  location: "Kathmandu, Nepal",
-
-  education: {
-    degree: "BSc CSIT",
-    campus: "Amrit Science Campus"
-  },
-
-  interests: [
-    "Full-Stack Engineering",
-    "Creative Development",
-    "Artificial Intelligence",
-    "Cybersecurity"
-  ],
-
-  workflow: [
-    "Research",
-    "Design",
-    "Build",
-    "Debug",
-    "Iterate",
-    "Ship"
-  ],
-
-  philosophy: "Build things that matter.",
-
-  status: "Continuously evolving"
-};
-```
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2200&pause=700&color=3DDC97&center=true&vCenter=true&width=750&height=35&lines=%24+git+commit+-m+%22keep+building%22;%24+npm+run+build;%24+python+main.py;%24+git+push+origin+main;%5BOK%5D+All+systems+operational" alt="Runtime Terminal"/>
-
-</div>
-
----
-
-### `03 / TECHNOLOGY STACK`
-
-<div align="center">
-
-<sub>01 — PROGRAMMING LANGUAGES</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js,php,html,css&theme=dark" alt="Languages"/>
-
-<br/><br/>
-
-<sub>02 — FRONTEND ENGINEERING</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" alt="Frontend"/>
-
-<br/><br/>
-
-<sub>03 — BACKEND & DATA</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mysql,mongodb,firebase&theme=dark" alt="Backend"/>
-
-<br/><br/>
-
-<sub>04 — DEVELOPMENT ENVIRONMENT</sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,netlify&theme=dark" alt="Tools"/>
-
-<br/><br/>
-
-<sub>Technologies I use, study, and experiment with.</sub>
-
-</div>
-
----
-
-### `04 / SELECTED WORK`
-
-<div align="center">
-
-<sub>PROJECT ARCHIVE &nbsp; / &nbsp; EXPERIMENTS &nbsp; / &nbsp; ACTIVE DEVELOPMENT</sub>
+<sub>SELECTED WORK / PERSONAL EXPERIMENTS / ACTIVE RESEARCH</sub>
 
 <br/><br/>
 
 <a href="https://github.com/Rijanaryal?tab=repositories">
-  <img src="./assets/reejan-project-cards.gif" width="100%" alt="Project Archive"/>
+  <img src="./assets/reejan-project-cards.gif" width="100%" alt="Project archive"/>
 </a>
-
-</div>
-
-<br/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### AI Interview Coach
+**001 — AI Interview Coach**
 
-`ACTIVE DEVELOPMENT`
+`AI` `FULL STACK` `APPLICATION`
 
-An AI-powered interview preparation platform exploring intelligent feedback, interactive user experiences, and full-stack architecture.
+An intelligent interview preparation platform exploring AI-generated feedback and interactive learning experiences.
 
-**Focus:** AI · Backend · Frontend · UX
+<sub>STATUS / IN DEVELOPMENT</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### Personal Portfolio
+**002 — Personal Portfolio**
 
-`LIVE`
+`WEB` `DESIGN` `INTERACTION`
 
-A personal digital space showcasing my projects, development journey, and creative experiments.
+My personal space for documenting projects, experiments, and creative development.
 
-**Focus:** Web · Interaction · Design
-
-<a href="https://rijanaryal.com.np">Explore portfolio ↗</a>
+[Visit project ↗](https://rijanaryal.com.np)
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-
-<a href="https://github.com/Rijanaryal?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=00E5FF"/>
-</a>
-
-</div>
+[View complete project archive ↗](https://github.com/Rijanaryal?tab=repositories)
 
 ---
 
-### `05 / ENGINEERING MINDSET`
-
-<div align="center">
-
-<sub>FROM INTERFACE TO INFRASTRUCTURE</sub>
-
-</div>
-
-```mermaid
-flowchart LR
-    A["Client"] --> B["API Layer"]
-    B --> C["Application Logic"]
-    C --> D["Data Layer"]
-    D --> E["Response"]
-    E --> A
-
-    C -.-> F["Authentication"]
-    C -.-> G["Validation"]
-
-    classDef cyan fill:#0D1117,stroke:#00E5FF,color:#C9D1D9
-    classDef violet fill:#0D1117,stroke:#A78BFA,color:#C9D1D9
-    classDef green fill:#0D1117,stroke:#3DDC97,color:#C9D1D9
-
-    class A,E cyan
-    class B,C,D violet
-    class F,G green
-```
+### /04 — System architecture
 
 ```text
-ENGINEERING PRINCIPLES
-──────────────────────────────────────────────
-01   Write code that humans can understand.
-02   Design with intention, not decoration.
-03   Understand the problem before the tools.
-04   Treat security as a responsibility.
-05   Build, test, improve, repeat.
-──────────────────────────────────────────────
+                        ┌──────────────┐
+                        │    CLIENT    │
+                        └──────┬───────┘
+                               │
+                         HTTP / HTTPS
+                               │
+                        ┌──────▼───────┐
+                        │  API LAYER   │
+                        └──────┬───────┘
+                               │
+              ┌────────────────┼────────────────┐
+              │                │                │
+       ┌──────▼──────┐  ┌──────▼──────┐  ┌──────▼──────┐
+       │    AUTH     │  │   SERVICE   │  │ VALIDATION  │
+       └─────────────┘  └──────┬──────┘  └─────────────┘
+                               │
+                        ┌──────▼───────┐
+                        │   DATABASE   │
+                        └──────────────┘
 ```
+
+<sub>Exploring the engineering behind modern applications.</sub>
 
 ---
 
-### `06 / GITHUB TELEMETRY`
+### /05 — Research log
+
+```diff
++ Full-stack application architecture
++ REST API development
++ Interactive web experiences
+
+! Artificial intelligence integration
+! Creative coding and motion systems
+! Application security
+
+# Data structures and algorithms
+# Computer science fundamentals
+# Open-source engineering
+```
+
+<details>
+<summary><b>Expand development roadmap</b></summary>
+
+<br/>
+
+- [ ] Strengthen software architecture fundamentals
+- [ ] Build production-ready full-stack applications
+- [ ] Explore AI-assisted applications
+- [ ] Study secure application development
+- [ ] Contribute to open-source software
+- [ ] Experiment with creative web technologies
+
+</details>
+
+---
+
+### /06 — Repository analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rijanaryal&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9&border_radius=12" width="42%" alt="Language Statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Rijanaryal&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=58A6FF&border_radius=4" alt="Repository statistics"/>
 
-<img src="https://streak-stats.demolab.com?user=Rijanaryal&background=0D1117&hide_border=true&ring=00E5FF&fire=A78BFA&currStreakLabel=00E5FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border_radius=12" width="55%" alt="Contribution Streak"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rijanaryal&layout=compact&hide_border=true&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&border_radius=4" alt="Repository languages"/>
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rijanaryal&bg_color=0D1117&color=8B949E&line=00E5FF&point=A78BFA&area=true&hide_border=true&custom_title=Development%20Activity" width="100%" alt="Development Activity"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rijanaryal&bg_color=0D1117&color=8B949E&line=58A6FF&point=FFFFFF&area=true&hide_border=true&custom_title=COMMIT%20HISTORY" alt="Commit history"/>
 
 </div>
 
 ---
 
-### `07 / CURRENT EXPLORATION`
-
-```text
-$ cat research.log
-
-[ACTIVE]    Full-stack application development
-[ACTIVE]    JavaScript and React ecosystem
-[ACTIVE]    REST APIs and backend architecture
-[EXPLORING] Artificial intelligence integration
-[EXPLORING] Creative coding and motion design
-[LEARNING]  Cybersecurity fundamentals
-[LEARNING]  Data structures and algorithms
-[NEXT]      Open-source collaboration
-```
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/WEB_ENGINEERING-0D1117?style=flat-square&logo=react&logoColor=00E5FF"/>
-<img src="https://img.shields.io/badge/AI_SYSTEMS-0D1117?style=flat-square&logo=python&logoColor=A78BFA"/>
-<img src="https://img.shields.io/badge/SECURITY-0D1117?style=flat-square&logo=hackthebox&logoColor=3DDC97"/>
-<img src="https://img.shields.io/badge/CREATIVE_DEVELOPMENT-0D1117?style=flat-square&logo=figma&logoColor=F472B6"/>
-
-</div>
-
----
-
-### `08 / MISSION LOG`
-
-```text
-MISSION_ID    : NEXT_CHAPTER
-ENVIRONMENT   : DEVELOPMENT
-MODE          : CONTINUOUS LEARNING
-```
-
-- [x] Start building real-world projects
-- [ ] Strengthen full-stack engineering skills
-- [ ] Build production-ready applications
-- [ ] Explore AI-powered software systems
-- [ ] Develop secure coding practices
-- [ ] Contribute to open-source projects
-- [ ] Build meaningful digital products
-
-<sub>Progress is measured in what I learn, build, and improve.</sub>
-
----
-
-### `09 / CONTRIBUTION MATRIX`
+### /07 — Contribution history
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rijanaryal/Rijanaryal/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rijanaryal/Rijanaryal/output/github-contribution-grid-snake.svg"/>
-  <img alt="Contribution Matrix" src="https://raw.githubusercontent.com/Rijanaryal/Rijanaryal/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+  <img src="https://raw.githubusercontent.com/Rijanaryal/Rijanaryal/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution history"/>
 </picture>
 
 </div>
 
 ---
 
-### `10 / ESTABLISH CONNECTION`
-
 <div align="center">
 
-```text
-CONNECTION STATUS : AVAILABLE
-LOCATION          : KATHMANDU, NP
-PROTOCOL          : HUMAN TO HUMAN
-```
-
-Open to conversations about software, creative development,
-AI, and interesting projects.
+<code>REEJAN ARYAL © 2026</code>
 
 <br/>
 
-<a href="https://rijanaryal.com.np">
-  <img src="https://img.shields.io/badge/WEBSITE-0D1117?style=for-the-badge&logo=vercel&logoColor=00E5FF"/>
-</a>
-<a href="https://github.com/Rijanaryal">
-  <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="mailto:rijanaryal1868@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=A78BFA"/>
-</a>
+<sub>27.7172° N / 85.3240° E — KATHMANDU, NEPAL</sub>
 
 <br/><br/>
 
-**Don't just consume technology. Create with it.**
-
-<sub>DESIGNED WITH INTENTION. BUILT WITH CURIOSITY.</sub>
+<a href="https://rijanaryal.com.np">website</a>
+&nbsp; / &nbsp;
+<a href="mailto:rijanaryal1868@gmail.com">email</a>
+&nbsp; / &nbsp;
+<a href="https://github.com/Rijanaryal">source</a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1500&color=3DDC97&center=true&vCenter=true&width=650&height=35&lines=%3E+Session+complete.;%3E+Thanks+for+stopping+by.;%3E+See+you+in+the+next+commit." alt="End Session"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:312E81,100:00E5FF&height=100&section=footer" width="100%"/>
+<img src="https://komarev.com/ghpvc/?username=Rijanaryal&style=flat-square&color=0D1117&label=VISITORS" alt="Profile visitors"/>
 
 </div>
 
-<!-- EOF / KEEP BUILDING -->
+<!-- END OF FILE -->
