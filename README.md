@@ -5,7 +5,6 @@
   </a>
 </div>
 
-## 01 · Who Am I?
 
 ## 01 · Who Am I?
 
