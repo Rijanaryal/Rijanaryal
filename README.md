@@ -7,33 +7,19 @@
 
 ## 01 · Who Am I?
 
-<table>
-<tr>
-<td width="58%" valign="top">
+## 01 · Who Am I?
 
-```text
-┌──────────────────────────────────────────────┐
-│ NAME      → Reejan Aryal                     │
-│ LOCATION  → Kathmandu, Nepal                 │
-│ ROLE      → Software Developer               │
-│ FOCUS     → Web • UI/UX • AI • Security       │
-│ STUDYING  → BSc CSIT (ASCOL)                  │
-│ MOTTO     → Ideas → UI → Products            │
-└──────────────────────────────────────────────┘
-```
+<div align="center">
+  <a href="https://rijanaryal.com.np">
+    <img
+      src="./assets/reejan-profile-detailed.gif"
+      width="100%"
+      alt="Reejan Aryal — Software Developer"
+    />
+  </a>
+</div>
 
-I'm a developer from Nepal who loves turning ideas into interactive digital experiences.
-
-I learn by **building real projects**: experimenting with new tech, breaking things, fixing them, and shipping something better each time.
-
-</td>
-<td width="42%" align="center" valign="middle">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Rijanaryal&show_icons=true&theme=transparent&hide_border=true&title_color=00E5FF&icon_color=7C3AED&text_color=FFFFFF&bg_color=00000000" width="100%" alt="GitHub Stats"/>
-
-</td>
-</tr>
-</table>
+---
 
 ---
 
