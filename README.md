@@ -120,7 +120,7 @@ $ system --status
 
 <div align="center">
   <a href="https://github.com/Rijanaryal">
-    <img src="./assets/reejan-project-cards.gif"
+    <img src="./assets/reejan-project-cards1.gif"
          width="100%"
          alt="REEJAN ARYAL - Animated Project Database" />
   </a>
