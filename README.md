@@ -171,34 +171,23 @@ flowchart LR
 
 ---
 
-## 11 · Connect
+<div align="center">
+  <a href="https://rijanaryal.com.np">
+    <img
+      src="./assets/reejan-skyline.gif"
+      width="100%"
+      alt="Rijan Aryal — Let's build something together"
+    />
+  </a>
+</div>
 
 <div align="center">
 
-<a href="https://github.com/Rijanaryal">
-  <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
+**Open to collaborations, creative projects
+and exciting opportunities.**
 
-<a href="mailto:rijanaryal1868@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<a href="https://rijanaryal.com.np">
-  <img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-</a>
-
-<br/><br/>
-
-💻 CODE &nbsp; 🚀 BUILD &nbsp; 🎨 DESIGN &nbsp; 🤖 EXPLORE &nbsp; 🔐 SECURE &nbsp; 📚 LEARN
-
-<br/><br/>
-
-**Thanks for visiting my little corner of the internet. ⭐ a repo if something caught your eye!**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="footer" />
+[Website](https://rijanaryal.com.np) ·
+[GitHub](https://github.com/Rijanaryal) ·
+[Back to Top ↑](#top)
 
 </div>
