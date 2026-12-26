@@ -121,8 +121,6 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rijanaryal&layout=donut&theme=transparent&hide_border=true&title_color=00E5FF&text_color=FFFFFF" height="180" alt="top languages" />
-
 <img src="https://streak-stats.demolab.com?user=Rijanaryal&theme=transparent&hide_border=true&ring=00E5FF&fire=7C3AED&currStreakLabel=00E5FF" height="180" alt="streak" />
 
 <br/><br/>
@@ -136,27 +134,11 @@ flowchart LR
 ## 08 · Learning Engine
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2000&pause=600&color=00E5FF&center=true&vCenter=true&width=900&height=45&lines=Learning+JavaScript...;Learning+Next.js...;Learning+Backend+Architecture...;Exploring+AI...;Exploring+Cybersecurity...;Improving+Every+Day..." alt="learning" />
-</div>
-
-```text
-Web Development       [████████████████████░░]
-JavaScript / React    [███████████████░░░░░░░]
-Backend Development   [██████████████░░░░░░░░]
-AI Development        [███████████░░░░░░░░░░░]
-Cybersecurity         [█████████░░░░░░░░░░░░░]
-Open Source           [███████░░░░░░░░░░░░░░░]
-```
-
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/JavaScript-Advanced-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-Learning-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-Learning-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-Learning-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![AI](https://img.shields.io/badge/AI-Exploring-8A2BE2?style=for-the-badge)
-![Security](https://img.shields.io/badge/Cybersecurity-Learning-00C7FF?style=for-the-badge&logo=hackthebox&logoColor=white)
-
+  <img
+    src="./assets/reejan-learning-engine.gif"
+    width="100%"
+    alt="Learning Engine"
+  />
 </div>
 
 ---
