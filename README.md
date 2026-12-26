@@ -24,25 +24,13 @@
 
 ## 02 · About Me
 
-<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation"/>
-
-Hi, I'm **Reejan Aryal** 👋
-
-I'm a software developer from Nepal 🇳🇵 who enjoys building websites, experimenting with technology, exploring UI/UX, and turning ideas into real projects.
-
-I enjoy learning by building — from small experiments and web interfaces to larger applications involving frontend, backend, databases and AI.
-
-### 🚀 What I Do
-
-- 💻 Build web applications
-- 🎨 Explore UI/UX design
-- 🧠 Learn programming and software engineering
-- 🤖 Explore AI and emerging technologies
-- 🔐 Learn cybersecurity
-- 🛠️ Turn ideas into practical projects
-- 📚 Continuously improve my development skills
-
-<br clear="both"/>
+<div align="center">
+  <img
+    src="./assets/reejan-about-me.gif"
+    width="100%"
+    alt="Reejan Aryal — About Me"
+  />
+</div>
 
 <p align="center">
   <b>Building. 🚀 &nbsp; Learning. 📚 &nbsp; Creating. 💡 &nbsp; Improving. 🔥</b>
